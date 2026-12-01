@@ -1,10 +1,10 @@
 apiVersion: route53.aws.m.upbound.io/v1beta1
 kind: Zone
 metadata:
-  name: trololo-demotw-com
+  name: trololo-testafd-click
 spec:
   forProvider:
-    name: trololo.demotw.com
+    name: trololo.testafd.click
     comment: Managed by Crossplane
   providerConfigRef:
     kind: ClusterProviderConfig
